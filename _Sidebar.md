@@ -1,18 +1,21 @@
-# 📚 プロジェクト Wiki
+# Navigation
 
-* [[Home]] (トップページ)
-
----
-
-## 🛠️ プロジェクト A
-* [[Project/Overview]]
-* [[Project/Progress]]
-* [[Project/Subfolder/Details]]
+* [[home]]
 
 ---
 
-## 💡 ガイドライン
-* [[Guidelines/Writing-Style]]
-* [[Guidelines/FAQ]]
+## 🛠️ ベースシステム
+* [[Qubic]]
+* [[マイニング]]
+
+---
+
+## 💡 [[エコスステム]]
+* [[スマートコントラクト]]
+  * [[QX]]
+  * [[QSwap]]
+* [[DEX 取引所]]
+
+
 
 
