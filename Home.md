@@ -8,4 +8,4 @@ Welcome to the Qubic-Japan-Wiki !
 
 [[スマートコントラクト/QX]] [[スマートコントラクト]] [[QSWAP]] [[QubucTRADE]] [[Swap]]
 
-[smart-contract/QX]
+[[smart-contract]]
