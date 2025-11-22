@@ -15,6 +15,9 @@
   * [[QX]]
   * [[QSwap]]
 * [[DEX 取引所]]
+  * [[QubicTrade]]
+  * [[QxBoard]]
+
 
 
 
