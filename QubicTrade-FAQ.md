@@ -4,7 +4,7 @@ Discord チャンネルに投稿された内容を Gemini に翻訳してもら�
 
 ## 💻 [[QubicTrade]] – よくある質問（FAQ）
 
-（QubicTradeへの感謝として、QSWAPコミュニティメンバーによって作成されました）
+（QubicTradeへの感謝として、[[QSWAP]]コミュニティメンバーによって作成されました）
 
 ---
 
