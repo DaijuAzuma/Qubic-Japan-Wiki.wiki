@@ -4,6 +4,6 @@ Welcome to the Qubic-Japan-Wiki !
  * 特にリンクのルックアップまわり。
 
 ----
-[エコシステム]
+[[エコシステム]]
 
-[QX] [スマートコントラクト] [QSWAP] [QubucTRADE] [Swap]
+[[QX]] [[スマートコントラクト]] [[QSWAP]] [[QubucTRADE]] [[Swap]]
