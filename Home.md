@@ -6,4 +6,4 @@ Welcome to the Qubic-Japan-Wiki !
 ----
 [エコシステム](Qubic-Eco‐system)
 
-QX QSWAP QubucTRADE Swap
+[QX](スマートコントラクト/QX) QSWAP QubucTRADE Swap
