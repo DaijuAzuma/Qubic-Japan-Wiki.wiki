@@ -1,1 +1,1 @@
-Qubic Japan Discord -- Qubic Jpan 𝕏 -- [Qubic Japan 通信｜note](https://note.com/daiju_azuma/m/m9e80489018b3)
+Qubic Japan Discord -- [Qubic Japan / 𝕏](https://x.com/Qubician_f_jp) -- [Qubic Japan 通信｜note](https://note.com/daiju_azuma/m/m9e80489018b3)
