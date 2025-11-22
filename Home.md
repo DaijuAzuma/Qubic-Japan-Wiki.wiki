@@ -4,4 +4,6 @@ Welcome to the Qubic-Japan-Wiki !
  * 特にリンクのルックアップまわり。
 
 ----
+[エコシステム](url)
+
 QX QSWAP QubucTRADE Swap
