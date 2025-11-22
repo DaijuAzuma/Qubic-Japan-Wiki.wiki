@@ -6,6 +6,6 @@ Welcome to the Qubic-Japan-Wiki !
 ----
 [[エコシステム]]
 
-[[スマートコントラクト/QX]] [[スマートコントラクト]] [[QSWAP]] [[QubucTRADE]] [[Swap]]
+[[スマートコントラクト/QX]] [[スマートコントラクト]] [[QSWAP]] [[QubucTRADE]] [[QSwap]]
 
 [[smart-contract]]
