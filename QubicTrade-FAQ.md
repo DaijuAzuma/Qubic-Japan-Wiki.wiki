@@ -1,4 +1,4 @@
-はい、QubicTradeのFAQを日本語に翻訳します。
+Discord チャンネルに投稿された内容を Gemini に翻訳してもらいました。
 
 ---
 
